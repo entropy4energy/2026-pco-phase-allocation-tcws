@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript when using this repository."
+title: "Iron-Driven Phase Allocation Amplifies Hydrogen Production in Poly-Cation Oxides"
+type: software
+authors:
+  - family-names: Hu
+    given-names: Jiayue
+  - family-names: Kane
+    given-names: Kenneth
+  - family-names: Bregman
+    given-names: Avi
+  - family-names: King
+    given-names: Keith A.
+  - family-names: Rao
+    given-names: Karun Kumar
+  - family-names: He
+    given-names: Mo-Rigen
+  - family-names: Spada
+    given-names: Jason
+  - family-names: Li
+    given-names: Tianhao
+  - family-names: Xu
+    given-names: Xiao
+  - family-names: Han
+    given-names: Guangshuai
+  - family-names: Dupuy
+    given-names: Alexander D.
+  - family-names: Hall
+    given-names: Anthony Shoji
+  - family-names: McDaniel
+    given-names: Anthony H.
+  - family-names: Oses
+    given-names: Corey
+repository-code: "https://github.com/entropy4energy/2026-pco-phase-allocation-tcws"
+date-released: "2026-08-23"

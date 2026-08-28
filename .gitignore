@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Large local staging trees. These are uploaded separately and must not
+# enter the public Git history.
+DATA/
+JOURNAL_UPLOAD/
+*.zip
+*.tar
+*.tar.gz
+
+# Local editor and operating-system files.
+.idea/
+.vscode/
+Thumbs.db
