@@ -31,11 +31,11 @@ LAMBDA_COEFS = {
 
 def parse_args():
     p = argparse.ArgumentParser(description="Process Task D PRSA model stages D5-D7.")
-    p.add_argument("--c2", default="/mnt/data/C2_13x_Packet_Definitions.xlsx")
-    p.add_argument("--d1", default="/mnt/data/TaskD_D1_PCLE_Reduction_13x_Output.xlsx")
-    p.add_argument("--d2", default="/mnt/data/TaskD_D2_HALITE_Reduced_Endmember_13x_Output.xlsx")
-    p.add_argument("--steam800", default="/mnt/data/TaskD_D4_Steam_800C_13x_Output.xlsx")
-    p.add_argument("--steam1100", default="/mnt/data/TaskD_D4_Steam_1100C_13x_Output.xlsx")
+    p.add_argument("--c2", default="/mnt/data/c2_13x_packet_definitions.xlsx")
+    p.add_argument("--d1", default="/mnt/data/taskd_d1_local_equilibrium_reduction_13x_output.xlsx")
+    p.add_argument("--d2", default="/mnt/data/taskd_d2_halite_reduced_endmember_13x_output.xlsx")
+    p.add_argument("--steam800", default="/mnt/data/taskd_d4_steam_800c_13x_output.xlsx")
+    p.add_argument("--steam1100", default="/mnt/data/taskd_d4_steam_1100c_13x_output.xlsx")
     p.add_argument("--main-logpH2", type=float, default=-5.0)
     p.add_argument("--outdir", default="/mnt/data")
     return p.parse_args()
@@ -403,7 +403,7 @@ def main():
     wide=wide.merge(exp_wide,on="xFe",how="left")
 
     # Write workbook
-    out_xlsx=outdir/"TaskD_PRSA_13x_Final_Model.xlsx"
+    out_xlsx=outdir/"taskd_phase_resolved_source_allocation_13x_final_model.xlsx"
     with pd.ExcelWriter(out_xlsx, engine="xlsxwriter") as writer:
         pd.DataFrame({"Item":["Purpose","Main log10(pH2/bar)","Lambda source","Steam H2O condition","Reduction condition"],"Value":["Task D PRSA model stages D5-D7",args.main_logpH2,"Task C single-linear lambda, temperature-specific","AC(H2O1,GAS)=0.4 at P=0.1 bar -> pH2O=0.04 bar","AC(O2,GAS)=1E-5 at P=0.1 bar -> pO2=1E-6 bar"]}).to_excel(writer,sheet_name="Instructions",index=False)
         packets.to_excel(writer,sheet_name="D0_C2_Packets",index=False)

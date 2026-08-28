@@ -10,7 +10,7 @@ For Fe-lean, baseline, and Fe-rich PCO, the calculated global-equilibrium capaci
 
 ## Files
 
-- `project/TaskC_O2Capacity_FeSweep_TCOX13.tcu` : Thermo-Calc composition-sweep project.
+- `project/taskc_o2capacity_fesweep_tcox13.tcu` : Thermo-Calc composition-sweep project.
 - `raw_data/TaskC_RED_1300_*`, `TaskC_OX_800_*`, and `TaskC_OX_1100_*` : sweep exports.
 - `raw_data/TaskC_SE_*` : exact Fe-lean, baseline, and Fe-rich state evaluations.
 - `scripts/process_taskC_figure6c_data.py` : processes direct states and capacity curves.

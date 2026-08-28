@@ -11,12 +11,12 @@ No restored phase acquires a positive equilibrium amount under the audited condi
 ## Files
 
 - `project/D1_13x_SENS_RED_ALL_*` : broader-phase reduction calculations.
-- `project/D2_13x_SENS_RED_S_DEEP.tcu` : deeper-reduction sensitivity calculation.
+- `project/d2_13x_sens_red_s_deep.tcu` : deeper-reduction sensitivity calculation.
 - `project/D4_13x_SENS_WS800_ALL_*` and `D4_13x_SENS_WS1100_ALL_*` : steam calculations.
-- `raw_data/1_Broad_Phase_PCLE/` : local-equilibrium sensitivity exports.
-- `raw_data/2_Broad_Phase_Deeper_Reduction/` : deeper-reduction exports.
-- `raw_data/3_Broad_Phase_Steam/STEAM_800/` and `STEAM_1100/` : steam sensitivity exports.
+- `raw_data/01_broad_phase_local_equilibrium/` : local-equilibrium sensitivity exports.
+- `raw_data/02_broad_phase_deeper_reduction/` : deeper-reduction exports.
+- `raw_data/03_broad_phase_steam/steam_800/` and `steam_1100/` : steam sensitivity exports.
 - `scripts/postprocess_taskd_broader_phase_sensitivity.py` : compares the broad- and restricted-phase results.
-- `figure_data/TaskD_Broader_Phase_Sensitivity_Postprocessing.xlsx` : compiled audit results.
+- `figure_data/taskd_broader_phase_sensitivity_postprocessing.xlsx` : compiled audit results.
 
 This directory is a robustness check; the primary hydrogen-production workflow remains in `../04_hydrogen_production/`.

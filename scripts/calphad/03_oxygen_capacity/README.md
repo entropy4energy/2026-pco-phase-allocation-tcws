@@ -8,12 +8,12 @@ Thirteen compositions (`x_Fe = 0.100, 0.125, ..., 0.400`) are represented as fix
 
 ## Files
 
-- `project/C0_GasCheck/` : gas-condition validation projects.
-- `project/C1_FreezePackets/` : phase-associated packet construction.
-- `project/C3_LocalEquilibrium/` : local-equilibrium capacity calculations.
-- `raw_data/C0_GasCheck/` through `raw_data/C5_DeeperReduction/` : calculation exports and endpoint data.
-- `scripts/prepare_taskC_insight_data.py` : assembles model, packet, experimental, and fitted tables.
-- `scripts/plot_taskC_insights.py` : generates oxygen-capacity diagnostic figures.
+- `project/c0_gas_check/` : gas-condition validation projects.
+- `project/c1_freeze_packets/` : phase-associated packet construction.
+- `project/c3_local_equilibrium/` : local-equilibrium capacity calculations.
+- `raw_data/c0_gas_check/` through `raw_data/c5_deeper_reduction/` : calculation exports and endpoint data.
+- `scripts/prepare_taskc_insight_data.py` : assembles model, packet, experimental, and fitted tables.
+- `scripts/plot_taskc_insights.py` : generates oxygen-capacity diagnostic figures.
 - `figure_data/` : numerical capacity summaries, packet contributions, intrinsic oxygen swings, experimental points, lambda anchors/fits, and the Figure 6c workbook.
 
 ## Interpretation

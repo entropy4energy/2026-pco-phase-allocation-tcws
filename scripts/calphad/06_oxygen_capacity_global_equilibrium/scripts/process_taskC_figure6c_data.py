@@ -27,9 +27,9 @@ VARIANT_LABEL = {"Felean": "Fe-lean", "Baseline": "Baseline", "Ferich": "Fe-rich
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description="Process Task C O2 capacity Thermo-Calc outputs for Figure 6c.")
-    p.add_argument("--red-sweep", default="TaskC_RED_1300_pO2_2E-4_raw.xls")
-    p.add_argument("--ox800-sweep", default="TaskC_OX_800_pO2_2E-4_raw.xls")
-    p.add_argument("--ox1100-sweep", default="TaskC_OX_1100_pO2_2E-4_raw.xls")
+    p.add_argument("--red-sweep", default="taskc_red_1300_po2_2e_4_raw.xls")
+    p.add_argument("--ox800-sweep", default="taskc_ox_800_po2_2e_4_raw.xls")
+    p.add_argument("--ox1100-sweep", default="taskc_ox_1100_po2_2e_4_raw.xls")
     p.add_argument("--se-dir", default=".", help="Directory containing TaskC_SE_* files")
     p.add_argument("--outdir", default=".")
     p.add_argument("--x-min", type=float, default=0.10)

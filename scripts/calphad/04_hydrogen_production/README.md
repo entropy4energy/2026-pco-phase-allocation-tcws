@@ -10,13 +10,13 @@ Phase-associated endpoints are recalculated for thermal reduction at 1300 degree
 
 - `project/D1_*` and `project/D2_*` : reduction endpoint projects for the 13-composition sweep.
 - `project/TaskD_D4_Steam_*` : steam-equilibrium projects at 800 and 1100 degrees C.
-- `raw_data/1_13x_HALITE_Reduced_Endmembers/` and `2_13x_HALITE_Reduced_Endmember/` : reduced-state exports.
-- `raw_data/3_STEAM/STEAM_800_pH2scan/` and `STEAM_1100_pH2scan/` : steam/product-H2 sensitivity exports.
-- `scripts/process_taskD.py` : primary processing workflow.
-- `scripts/prepare_taskD_insight_data.py` : assembles stage, packet, fit, and sensitivity tables.
-- `scripts/plot_taskD_H2_equilibrium_maps.py` and `plot_taskD_insights.py` : plotting workflows.
+- `raw_data/01_13x_halite_reduced_endmembers/` and `02_13x_halite_reduced_endmember/` : reduced-state exports.
+- `raw_data/03_steam/steam_800_ph2_scan/` and `steam_1100_ph2_scan/` : steam/product-H2 sensitivity exports.
+- `scripts/process_taskd.py` : primary processing workflow.
+- `scripts/prepare_taskd_insight_data.py` : assembles stage, packet, fit, and sensitivity tables.
+- `scripts/plot_taskd_h2_equilibrium_maps.py` and `plot_taskd_insights.py` : plotting workflows.
 - `figure_data/` : equilibrium maps, experimental points, utilization fits, phase/path contributions, thresholds, and the final model workbook.
 
 ## Interpretation
 
-The equilibrium H2 capacity is not the same as the measured 60-minute yield. Use `taskD_stage_funnel.csv` and the associated contribution tables to preserve the distinction between thermodynamic inventory, equilibrium recoverability, and finite-time utilization.
+The equilibrium H2 capacity is not the same as the measured 60-minute yield. Use `taskd_stage_funnel.csv` and the associated contribution tables to preserve the distinction between thermodynamic inventory, equilibrium recoverability, and finite-time utilization.

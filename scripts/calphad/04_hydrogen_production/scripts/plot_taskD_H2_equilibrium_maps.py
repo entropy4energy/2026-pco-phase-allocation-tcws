@@ -3,7 +3,7 @@
 Create separate H2 equilibrium maps at 800 and 1100 °C.
 
 Input:
-    TaskD_H2_Equilibrium_Maps_Interpolated_Long.csv
+    taskd_h2_equilibrium_maps_interpolated_long.csv
 
 Outputs:
     H2_equilibrium_map_800C.png
@@ -113,7 +113,7 @@ def main():
     parser.add_argument(
         "--input",
         type=Path,
-        default=Path("TaskD_H2_Equilibrium_Maps_Interpolated_Long.csv"),
+        default=Path("taskd_h2_equilibrium_maps_interpolated_long.csv"),
         help="Interpolated long-format CSV.",
     )
     parser.add_argument(

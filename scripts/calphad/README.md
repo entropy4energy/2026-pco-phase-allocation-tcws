@@ -30,10 +30,12 @@ Calculations were performed in Thermo-Calc 2024b using the TCOX13 Metal Oxide So
 - `raw_data/` : direct Thermo-Calc exports and intermediate calculation tables.
 - `scripts/` : processing and plotting code.
 - `figure_data/` : processed numerical values used for the manuscript figures.
-- `environment/` : software and Python dependency notes, when retained for the module.
 
 Module directories use lowercase snake case for navigation.
-Native Thermo-Calc export folders keep their original names where processing
-scripts refer to those names directly.
+Raw export folders and files in the public data mirror use normalized names.
+The mirror includes `filename_map.tsv` to connect those names to the original
+Thermo-Calc export names.
 
 The `.tcu` files require a licensed Thermo-Calc/TCOX13 installation. The exported tables and Python scripts allow inspection and reproduction of the downstream data processing without rerunning Thermo-Calc.
+See [`software_environment.md`](software_environment.md) for software and
+package requirements.

@@ -263,7 +263,7 @@ def write_csv(path: str | Path, rows: Sequence[Dict[str, Any]], fieldnames: Sequ
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Process Thermo-Calc Task A composition sweep for Figure 6a.")
-    parser.add_argument("input_xls", nargs="?", default="TaskA_FeSweep_Tfreeze880_air_TOX13.xls")
+    parser.add_argument("input_xls", nargs="?", default="taska_fesweep_tfreeze880_air_tox13.xls")
     parser.add_argument("--outdir", default=".")
     args = parser.parse_args()
 

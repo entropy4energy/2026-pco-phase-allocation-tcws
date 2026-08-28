@@ -59,23 +59,23 @@ POSITIVE_TOL = 1.0e-12
 PHASE_FLAG_WT_PERCENT = 0.5
 
 BROAD_FILE_CONFIG = {
-    "SENS_RED_R_ALL.xlsx": ("RED_LOCAL", "R"),
-    "SENS_RED_S_ALL.xlsx": ("RED_LOCAL", "S"),
-    "SENS_RED_S_DEEP_ALL.xlsx": ("RED_DEEP", "S"),
-    "SENS_WS800_R_ALL.xlsx": ("STEAM_800", "R"),
-    "SENS_WS800_S_ALL.xlsx": ("STEAM_800", "S"),
-    "SENS_WS1100_R_ALL.xlsx": ("STEAM_1100", "R"),
-    "SENS_WS1100_S_ALL.xlsx": ("STEAM_1100", "S"),
+    "sens_red_r_all.xlsx": ("RED_LOCAL", "R"),
+    "sens_red_s_all.xlsx": ("RED_LOCAL", "S"),
+    "sens_red_s_deep_all.xlsx": ("RED_DEEP", "S"),
+    "sens_ws800_r_all.xlsx": ("STEAM_800", "R"),
+    "sens_ws800_s_all.xlsx": ("STEAM_800", "S"),
+    "sens_ws1100_r_all.xlsx": ("STEAM_1100", "R"),
+    "sens_ws1100_s_all.xlsx": ("STEAM_1100", "S"),
 }
 
 DEFAULT_FILES = {
-    "packet": "C2_13x_Packet_Definitions.xlsx",
+    "packet": "c2_13x_packet_definitions.xlsx",
     "lambda": "StageG_Figure6c_SingleLinear_Final_13x_Model.xlsx",
-    "taskd": "TaskD_PRSA_13x_Final_Model.xlsx",
-    "restricted_d1": "TaskD_D1_PCLE_Reduction_13x_Output.xlsx",
-    "restricted_d2": "TaskD_D2_HALITE_Reduced_Endmember_13x_Output.xlsx",
-    "restricted_ws800": "TaskD_D4_Steam_800C_13x_Output.xlsx",
-    "restricted_ws1100": "TaskD_D4_Steam_1100C_13x_Output.xlsx",
+    "taskd": "taskd_phase_resolved_source_allocation_13x_final_model.xlsx",
+    "restricted_d1": "taskd_d1_local_equilibrium_reduction_13x_output.xlsx",
+    "restricted_d2": "taskd_d2_halite_reduced_endmember_13x_output.xlsx",
+    "restricted_ws800": "taskd_d4_steam_800c_13x_output.xlsx",
+    "restricted_ws1100": "taskd_d4_steam_1100c_13x_output.xlsx",
 }
 
 # Existing single-linear eta relations used for non-anchor compositions.
@@ -1210,13 +1210,13 @@ def build_output_workbook(
     # Source provenance -------------------------------------------------------
     provenance_headers = ["Role", "File", "Worksheet(s)/selection", "Data used", "Basis", "Notes"]
     provenance_rows = [
-        ["Broader reduction", "SENS_RED_R_ALL.xlsx", "13 worksheets", "R-packet local reduction", "1 mol packet cations", "1300 °C, P_tot=0.1 bar, AC(O2)=1e-5"],
-        ["Broader reduction", "SENS_RED_S_ALL.xlsx", "13 worksheets", "S-packet local reduction", "1 mol packet cations", "1300 °C, P_tot=0.1 bar, AC(O2)=1e-5"],
-        ["Broader deeper endpoint", "SENS_RED_S_DEEP_ALL.xlsx", "13 worksheets", "S-packet deeper reduction", "1 mol packet cations", "SPINEL suppressed; broader competing phases restored"],
-        ["Broader steam", "SENS_WS800_R_ALL.xlsx", "13 worksheets", "R-packet steam state", "1 mol packet cations", "800 °C, AC(H2O1)=0.4, AC(H2)=1e-4"],
-        ["Broader steam", "SENS_WS800_S_ALL.xlsx", "13 worksheets", "S-packet steam state", "1 mol packet cations", "800 °C, AC(H2O1)=0.4, AC(H2)=1e-4"],
-        ["Broader steam", "SENS_WS1100_R_ALL.xlsx", "13 worksheets", "R-packet steam state", "1 mol packet cations", "1100 °C, AC(H2O1)=0.4, AC(H2)=1e-4"],
-        ["Broader steam", "SENS_WS1100_S_ALL.xlsx", "13 worksheets", "S-packet steam state", "1 mol packet cations", "1100 °C, AC(H2O1)=0.4, AC(H2)=1e-4"],
+        ["Broader reduction", "sens_red_r_all.xlsx", "13 worksheets", "R-packet local reduction", "1 mol packet cations", "1300 °C, P_tot=0.1 bar, AC(O2)=1e-5"],
+        ["Broader reduction", "sens_red_s_all.xlsx", "13 worksheets", "S-packet local reduction", "1 mol packet cations", "1300 °C, P_tot=0.1 bar, AC(O2)=1e-5"],
+        ["Broader deeper endpoint", "sens_red_s_deep_all.xlsx", "13 worksheets", "S-packet deeper reduction", "1 mol packet cations", "SPINEL suppressed; broader competing phases restored"],
+        ["Broader steam", "sens_ws800_r_all.xlsx", "13 worksheets", "R-packet steam state", "1 mol packet cations", "800 °C, AC(H2O1)=0.4, AC(H2)=1e-4"],
+        ["Broader steam", "sens_ws800_s_all.xlsx", "13 worksheets", "S-packet steam state", "1 mol packet cations", "800 °C, AC(H2O1)=0.4, AC(H2)=1e-4"],
+        ["Broader steam", "sens_ws1100_r_all.xlsx", "13 worksheets", "R-packet steam state", "1 mol packet cations", "1100 °C, AC(H2O1)=0.4, AC(H2)=1e-4"],
+        ["Broader steam", "sens_ws1100_s_all.xlsx", "13 worksheets", "S-packet steam state", "1 mol packet cations", "1100 °C, AC(H2O1)=0.4, AC(H2)=1e-4"],
         ["Packet definitions", DEFAULT_FILES["packet"], "Packet_Definitions / Reference_Mass", "n_cat,p^A, m_p^A, n_O,p^A, z_j,p, m_ref", "1 mol total sample cations", "Task A as-synthesized cation allocation"],
         ["Lambda", DEFAULT_FILES["lambda"], "Lambda_Anchor_Fit / Lambda_Fits", "Exact anchors and single-linear fits", "dimensionless", "Exact anchors used at x_Fe=0.125, 0.250, 0.375"],
         ["Eta and H2 anchors", DEFAULT_FILES["taskd"], "Experiment_Anchors / D6_Eta_Fits", "Experimental H2 yields and published eta fits", "dimensionless eta", "Exact eta anchors are recomputed against exact-lambda restricted Y_infinity"],
@@ -1754,7 +1754,7 @@ def parse_args(argv: Optional[Sequence[str]] = None) -> argparse.Namespace:
     parser.add_argument(
         "--output",
         type=Path,
-        default=Path("TaskD_Broader_Phase_Sensitivity_Postprocessing.xlsx"),
+        default=Path("taskd_broader_phase_sensitivity_postprocessing.xlsx"),
         help="Output workbook path. Relative paths are resolved against --input-dir.",
     )
     return parser.parse_args(argv)

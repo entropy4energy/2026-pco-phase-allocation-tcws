@@ -2,8 +2,8 @@ from PIL import Image, ImageEnhance, ImageFilter
 import numpy as np
 
 # ====================== 用户只需修改这里 ======================
-input_path  = "PCO_stoi_Fe.tif"          # 输入的红色 TIF 文件
-output_path = "PCO_stoi_Fe_green.tif"         # 输出文件（可改成 .png）
+input_path  = "pco_stoi_fe.tif"          # 输入的红色 TIF 文件
+output_path = "pco_stoi_fe_green.tif"         # 输出文件（可改成 .png）
 # =============================================================
 
 # 1. 读取 TIF

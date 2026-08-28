@@ -7,13 +7,13 @@ import math
 import numpy as np
 import pandas as pd
 
-input_path = Path("TaskB1_Felean_logpO2.xlsx")
+input_path = Path("taskb1_fe_lean_log_po2.xlsx")
 
-raw_long_csv_path = Path("TaskB1_Felean_Figure6b_processed_raw_points_v2.csv")
-grouped_csv_path = Path("TaskB1_Felean_Figure6b_grouped_curves_v2.csv")
-interp_long_csv_path = Path("TaskB1_Felean_Figure6b_interpolated_long_v2.csv")
-overlay_csv_path = Path("TaskB1_Felean_Figure6b_overlay_points_v2.csv")
-origin_xlsx_path = Path("TaskB1_Felean_Figure6b_Interpolated_OriginPro2024_v2.xlsx")
+raw_long_csv_path = Path("taskb1_fe_lean_Figure6b_processed_raw_points_v2.csv")
+grouped_csv_path = Path("taskb1_fe_lean_Figure6b_grouped_curves_v2.csv")
+interp_long_csv_path = Path("taskb1_fe_lean_Figure6b_interpolated_long_v2.csv")
+overlay_csv_path = Path("taskb1_fe_lean_Figure6b_overlay_points_v2.csv")
+origin_xlsx_path = Path("taskb1_fe_lean_Figure6b_Interpolated_OriginPro2024_v2.xlsx")
 
 t_min, t_max, t_step = 500.0, 1350.0, 5.0
 logp_min, logp_max, logp_step = -10.0, -2.0, 0.025

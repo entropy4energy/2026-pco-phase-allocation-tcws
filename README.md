@@ -37,6 +37,8 @@ https://s4e.ai/publications/2026-pco-phase-allocation-tcws/data/
 The local `DATA/` directory mirrors that URL structure. It is excluded from
 Git so that large microscopy files, instrument exports, and compressed
 archives do not enter the public code history.
+The mirror is organized as a browsable file tree. Compressed archives are kept
+only for provenance and journal-upload convenience.
 
 ## Software Notes
 

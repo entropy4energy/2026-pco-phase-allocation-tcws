@@ -12,8 +12,8 @@ from artifact_tool import Blob, SpreadsheetFile
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser()
-    p.add_argument('--c2', default='C2_13x_Packet_Definitions.xlsx')
-    p.add_argument('--stageef', default='TaskC_PCLE_C5_Lambda_Results.xlsx')
+    p.add_argument('--c2', default='c2_13x_packet_definitions.xlsx')
+    p.add_argument('--stageef', default='taskc_local_equilibrium_c5_lambda_results.xlsx')
     p.add_argument('--stageg', default='Figure6c_Final_13x_Model.xlsx')
     p.add_argument('--outdir', default='.')
     return p.parse_args()
@@ -212,13 +212,13 @@ def main() -> None:
             'method': r['method'],
         })
 
-    write_csv(outdir / 'taskC_packet_summary.csv', packet_summary)
-    write_csv(outdir / 'taskC_capacity_summary.csv', capacity_summary)
-    write_csv(outdir / 'taskC_capacity_contributions.csv', contribution_summary)
-    write_csv(outdir / 'taskC_intrinsic_oxygen_swing.csv', oxygen_swing)
-    write_csv(outdir / 'taskC_lambda_anchors.csv', lambda_anchors)
-    write_csv(outdir / 'taskC_lambda_fits.csv', lambda_fits)
-    write_csv(outdir / 'taskC_experiment_points.csv', experiments)
+    write_csv(outdir / 'taskc_packet_summary.csv', packet_summary)
+    write_csv(outdir / 'taskc_capacity_summary.csv', capacity_summary)
+    write_csv(outdir / 'taskc_capacity_contributions.csv', contribution_summary)
+    write_csv(outdir / 'taskc_intrinsic_oxygen_swing.csv', oxygen_swing)
+    write_csv(outdir / 'taskc_lambda_anchors.csv', lambda_anchors)
+    write_csv(outdir / 'taskc_lambda_fits.csv', lambda_fits)
+    write_csv(outdir / 'taskc_experiment_points.csv', experiments)
 
 
 

@@ -258,13 +258,13 @@ def main() -> None:
     outdir = Path(args.outdir)
     outdir.mkdir(parents=True, exist_ok=True)
 
-    stage = load_csv(datadir / "taskD_stage_funnel.csv")
-    packet = load_csv(datadir / "taskD_packet_phase_contributions.csv")
-    reduction = load_csv(datadir / "taskD_reduction_path.csv")
-    tempcomp = load_csv(datadir / "taskD_temperature_compensation.csv")
-    pH2 = load_csv(datadir / "taskD_pH2_sensitivity.csv")
-    thresholds = load_csv(datadir / "taskD_pH2_thresholds.csv")
-    exp = load_csv(datadir / "taskD_experiment_points.csv")
+    stage = load_csv(datadir / "taskd_stage_funnel.csv")
+    packet = load_csv(datadir / "taskd_packet_phase_contributions.csv")
+    reduction = load_csv(datadir / "taskd_reduction_path.csv")
+    tempcomp = load_csv(datadir / "taskd_temperature_compensation.csv")
+    pH2 = load_csv(datadir / "taskd_ph2_sensitivity.csv")
+    thresholds = load_csv(datadir / "taskd_ph2_thresholds.csv")
+    exp = load_csv(datadir / "taskd_experiment_points.csv")
 
     for T in (800, 1100):
         plot_stage_funnel(stage, exp, T, outdir, args.dpi)

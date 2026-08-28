@@ -10,9 +10,9 @@ The manuscript comparison gives calculated spinel fractions of 21.2, 43.6, and 6
 
 ## Files
 
-- `project/TaskA_asfabricated_TCOX13_freezein.tcu` : Thermo-Calc project.
+- `project/taska_asfabricated_tcox13_freezein.tcu` : Thermo-Calc project.
 - `raw_data/TaskA_*_Tscan_air_TOX13.xls` : composition-specific air temperature scans.
-- `raw_data/TaskA_FeSweep_Tfreeze880_air_TOX13.xls` : Fe-composition sweep at the selected reference condition.
+- `raw_data/taska_fesweep_tfreeze880_air_tox13.xls` : Fe-composition sweep at the selected reference condition.
 - `scripts/process_taskA_figure6a_data.py` : converts Thermo-Calc exports into figure-ready tables.
 - `scripts/plot_taskA_figure6a.py` : plots the phase-allocation comparison.
 - `figure_data/` : XRD points, interpolated values, processed rows, and the Figure 6a workbook.

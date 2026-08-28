@@ -7,8 +7,8 @@ import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 
-plot_data = Path("TaskB1_Felean_Figure6b_interpolated_long_v2.csv")
-overlay_data = Path("TaskB1_Felean_Figure6b_overlay_points_v2.csv")
+plot_data = Path("taskb1_fe_lean_Figure6b_interpolated_long_v2.csv")
+overlay_data = Path("taskb1_fe_lean_Figure6b_overlay_points_v2.csv")
 out_pdf = Path("Figure6b_Felean_interpolated_panel_v2.pdf")
 out_png = Path("Figure6b_Felean_interpolated_panel_v2.png")
 

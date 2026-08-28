@@ -14,7 +14,7 @@ from artifact_tool import Blob, SpreadsheetFile, Workbook
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description="Prepare Task D PRSA insight data.")
-    p.add_argument("--input", default="TaskD_PRSA_13x_Final_Model.xlsx", help="Input Task D PRSA workbook")
+    p.add_argument("--input", default="taskd_phase_resolved_source_allocation_13x_final_model.xlsx", help="Input Task D PRSA workbook")
     p.add_argument("--outdir", default=".", help="Output directory")
     p.add_argument("--main-logpH2", type=float, default=-5.0, help="Main log10(pH2/bar) used in Figure 6d")
     return p.parse_args()
@@ -230,15 +230,15 @@ def main() -> None:
 
     # Save CSVs.
     tables = {
-        "taskD_stage_funnel.csv": stage_funnel,
-        "taskD_packet_phase_contributions.csv": packet_contrib,
-        "taskD_reduction_path.csv": reduction_path,
-        "taskD_temperature_compensation.csv": temperature_compensation,
-        "taskD_pH2_sensitivity.csv": pH2_sensitivity,
-        "taskD_pH2_thresholds.csv": thresholds,
-        "taskD_experiment_points.csv": exp,
-        "taskD_eta_anchors.csv": eta_anchors,
-        "taskD_eta_fits.csv": eta_fits,
+        "taskd_stage_funnel.csv": stage_funnel,
+        "taskd_packet_phase_contributions.csv": packet_contrib,
+        "taskd_reduction_path.csv": reduction_path,
+        "taskd_temperature_compensation.csv": temperature_compensation,
+        "taskd_ph2_sensitivity.csv": pH2_sensitivity,
+        "taskd_ph2_thresholds.csv": thresholds,
+        "taskd_experiment_points.csv": exp,
+        "taskd_eta_anchors.csv": eta_anchors,
+        "taskd_eta_fits.csv": eta_fits,
     }
     for filename, rows in tables.items():
         write_csv(outdir / filename, rows)
@@ -247,7 +247,7 @@ def main() -> None:
     out_wb = Workbook.create()
     instructions = out_wb.worksheets.add("Instructions")
     instructions.get_range("A1:B12").values = [
-        ["Task D PRSA insight data", "Derived from TaskD_PRSA_13x_Final_Model.xlsx"],
+        ["Task D PRSA insight data", "Derived from taskd_phase_resolved_source_allocation_13x_final_model.xlsx"],
         ["Main pH2", f"log10(pH2/bar) = {args.main_logpH2:g}"],
         ["Stage_Funnel", "Reduction inventory, H2O/H2 thermodynamic gate, and 60 min final yield"],
         ["Packet_Contributions", "HALITE- and SPINEL-source contributions to vacancy inventory and steam recovery"],

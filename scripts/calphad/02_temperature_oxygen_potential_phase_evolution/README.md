@@ -9,7 +9,7 @@ Each composition was calculated independently over 500-1350 degrees C and `pO2 =
 ## Files
 
 - `project/TaskB1_*_repeated_OneAxis_TOX13.tcu` : composition-specific Thermo-Calc projects.
-- `raw_data/TaskB1_Baseline/`, `TaskB1_Felean/`, and `TaskB1_Ferich/` : direct calculation exports.
+- `raw_data/taskb1_baseline/`, `taskb1_fe_lean/`, and `taskb1_fe_rich/` : direct calculation exports.
 - `scripts/process_taskB1_*_figure6b_interpolated_data_v2.py` : cleans and interpolates exported tables.
 - `scripts/plot_taskB1_*_figure6b_interpolated_v2.py` : generates the composition-specific maps.
 - `figure_data/` : raw-point, overlay, grouped-curve, interpolated-long, and Origin-compatible tables for Figure 6b.
