@@ -25,7 +25,7 @@ Use this route if `root@mintaka` accepts SSH/rsync directly.
 Dry-run first:
 
 ```bash
-rsync -avzn --progress --chmod=D755,F644 \
+rsync -avzn --delete --progress --chmod=D755,F644 \
   /Users/corey/Dropbox/AI_WORKSPACE/Project_2026_PCO/2026-pco-phase-allocation-tcws/DATA/ \
   root@mintaka:/srv/s4e/app/pub/publications/2026-pco-phase-allocation-tcws/data/
 ```
@@ -33,7 +33,7 @@ rsync -avzn --progress --chmod=D755,F644 \
 Then upload:
 
 ```bash
-rsync -avz --progress --chmod=D755,F644 \
+rsync -avz --delete --progress --chmod=D755,F644 \
   /Users/corey/Dropbox/AI_WORKSPACE/Project_2026_PCO/2026-pco-phase-allocation-tcws/DATA/ \
   root@mintaka:/srv/s4e/app/pub/publications/2026-pco-phase-allocation-tcws/data/
 ```
@@ -52,7 +52,7 @@ ssh coses1@mintaka 'mkdir -p /tmp/2026-pco-phase-allocation-tcws-data'
 Dry-run the transfer into `/tmp`:
 
 ```bash
-rsync -avzn --progress \
+rsync -avzn --delete --progress \
   /Users/corey/Dropbox/AI_WORKSPACE/Project_2026_PCO/2026-pco-phase-allocation-tcws/DATA/ \
   coses1@mintaka:/tmp/2026-pco-phase-allocation-tcws-data/
 ```
@@ -60,7 +60,7 @@ rsync -avzn --progress \
 Upload into `/tmp`:
 
 ```bash
-rsync -avz --progress \
+rsync -avz --delete --progress \
   /Users/corey/Dropbox/AI_WORKSPACE/Project_2026_PCO/2026-pco-phase-allocation-tcws/DATA/ \
   coses1@mintaka:/tmp/2026-pco-phase-allocation-tcws-data/
 ```
@@ -68,7 +68,7 @@ rsync -avz --progress \
 Move the staged files into the public directory:
 
 ```bash
-ssh -t coses1@mintaka 'sudo rsync -a --chmod=D755,F644 /tmp/2026-pco-phase-allocation-tcws-data/ /srv/s4e/app/pub/publications/2026-pco-phase-allocation-tcws/data/'
+ssh -t coses1@mintaka 'sudo rsync -a --delete --chmod=D755,F644 /tmp/2026-pco-phase-allocation-tcws-data/ /srv/s4e/app/pub/publications/2026-pco-phase-allocation-tcws/data/'
 ```
 
 Remove the temporary copy after checking the public URL:

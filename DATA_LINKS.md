@@ -10,7 +10,7 @@ https://s4e.ai/publications/2026-pco-phase-allocation-tcws/data/
 |---|---|---|
 | `DATA/experimental/synthesis/` | `https://s4e.ai/publications/2026-pco-phase-allocation-tcws/data/experimental/synthesis/` | Synthesis log. |
 | `DATA/experimental/xrd/` | `https://s4e.ai/publications/2026-pco-phase-allocation-tcws/data/experimental/xrd/` | XRD patterns and Rietveld-refinement outputs. |
-| `DATA/experimental/sem-eds/` | `https://s4e.ai/publications/2026-pco-phase-allocation-tcws/data/experimental/sem-eds/` | SEM/BSE images, EDS maps, and microscopy compilation files. |
+| `DATA/experimental/sem_eds/` | `https://s4e.ai/publications/2026-pco-phase-allocation-tcws/data/experimental/sem_eds/` | SEM/BSE images, EDS maps, and microscopy compilation files. |
 | `DATA/experimental/tga/` | `https://s4e.ai/publications/2026-pco-phase-allocation-tcws/data/experimental/tga/` | Auxiliary thermogravimetric data archive. |
 | `DATA/experimental/sfr/` | `https://s4e.ai/publications/2026-pco-phase-allocation-tcws/data/experimental/sfr/` | Sandia stagnation-flow reactor data for blanks and PCO samples. |
 | `DATA/calphad/` | `https://s4e.ai/publications/2026-pco-phase-allocation-tcws/data/calphad/` | CALPHAD project files, exported tables, figure data, and rendered calculation figures. |
