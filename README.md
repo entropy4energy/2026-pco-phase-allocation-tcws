@@ -9,8 +9,9 @@ The repository keeps analysis code separate from large experimental files
 and CALPHAD export files. Bulk data are distributed through the S4E web
 mirror and through the journal submission archive.
 
-- **Input data:** XRD/Rietveld records, SEM/EDS images, auxiliary TGA
-  data, Sandia stagnation-flow reactor data, and CALPHAD inputs and exports.
+- **Input data:** XRD/Rietveld records, SEM/EDS images, transmission and
+  scanning-transmission electron microscopy records, auxiliary TGA data,
+  Sandia stagnation-flow reactor data, and CALPHAD inputs and exports.
 - **Analysis scripts:** CALPHAD post-processing and plotting scripts, plus
   SEM/EDS color-map utilities.
 - **Output:** Figure-ready processed data and rendered calculation figures
