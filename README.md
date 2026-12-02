@@ -19,8 +19,11 @@ mirror and through the journal submission archive.
 
 ## Repository Structure
 
-- `scripts/calphad/`: CALPHAD processing and plotting scripts.
+- `scripts/calphad/`: CALPHAD processing, plotting, and reference-temperature sensitivity scripts.
 - `scripts/sem_eds_color_maps/`: SEM/EDS color-map utilities.
+- `scripts/kinetic_modeling/`: water-splitting transient and endpoint analysis.
+- `scripts/reactor_analysis/`: paired gas integrations and uncertainty propagation.
+- `scripts/xrd/replacement_baseline/`: replacement-batch diffraction comparison.
 - `DATA/`: local upload staging tree, ignored by Git.
 - `JOURNAL_UPLOAD/`: local journal archive, ignored by Git.
 - `DATA_LINKS.md`: S4E data mirror map.
@@ -52,3 +55,5 @@ project files and exported tables for reproducibility.
 
 This repository is prepared for manuscript review. Please see
 `REVIEW_LICENSE.md` for the review-period reuse statement.
+
+See the [figure and table data guide](FIGURE_TABLE_DATA.md) for the data and scripts supporting the revised results.
